@@ -1,0 +1,99 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  /* background: linear-gradient(135deg, #667eea, #764ba2); */
+  color: #333;
+}
+
+/* Main Container */
+.container {
+  width: 60%;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.container h1 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Text Area */
+.Text_Area {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+  font-size: 16px;
+  margin-bottom: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.Text_Area:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+/* Buttons */
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #667eea;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Button Hover */
+button:hover {
+  background: #5a67d8;
+  transform: scale(1.05);
+}
+
+/* Summary Section */
+.summary {
+  width: 60%;
+  margin: 20px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Summary Headings */
+.summary h1 {
+  margin-bottom: 10px;
+}
+
+/* Summary Text */
+.summary p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container,
+  .summary {
+    width: 90%;
+  }
+
+  button {
+    width: 100%;
+  }
+}
